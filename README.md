@@ -1,0 +1,1 @@
+Parses a YAML manifest of Docker layer PO catalogs and writes compact JSON coverage stats. Emits an empty summary object when the input file has no entries.
